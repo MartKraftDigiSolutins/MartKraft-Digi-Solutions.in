@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MartKraft Digital Marketing | Startups & Businesses</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Blur Background Effects -->
+    <div class="bg-effects">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2" id="mouse-orb"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Canvas for Physics Debug/Background (Optional, but usually we just use the DOM elements) -->
+    <!-- <canvas id="matter-canvas"></canvas> -->
+
+    <nav class="navbar">
+        <div class="logo">MartKraft</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#internship">Internship</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="gradient-text">Grow Your Business with Smart Digital Marketing</h1>
+                <p>MartKraft helps startups and businesses grow through SEO, Social Media Marketing, Website
+                    Development, and Paid Advertising.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
+                    <a href="#internship" class="btn btn-outline">Apply for Internship</a>
+                </div>
+            </div>
+            <!-- Floating Physics Elements -->
+            <div class="physics-container" id="hero-icons-container">
+                <div class="physics-item hero-icon glass" data-shape="circle" data-type="hero"><i
+                        class="fas fa-search"></i> <span class="text-sm">SEO</span></div>
+                <div class="physics-item hero-icon glass" data-shape="circle" data-type="hero"><i
+                        class="fas fa-bullhorn"></i> <span class="text-sm">Ads</span></div>
+                <div class="physics-item hero-icon glass" data-shape="circle" data-type="hero"><i
+                        class="fas fa-hashtag"></i> <span class="text-sm">Social</span></div>
+                <div class="physics-item hero-icon glass" data-shape="circle" data-type="hero"><i
+                        class="fas fa-laptop-code"></i> <span class="text-sm">Web</span></div>
+            </div>
+        </section>
+
+        <!-- 2. About Section -->
+        <section id="about" class="about">
+            <div class="section-header">
+                <h2>About MartKraft</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <p class="lead">MartKraft is a modern digital marketing startup that helps businesses grow online
+                    through data-driven marketing strategies. Our mission is to help startups, small businesses, and
+                    brands build a strong digital presence.</p>
+            </div>
+        </section>
+
+        <!-- 3. Services Section -->
+        <section id="services" class="services">
+            <div class="section-header">
+                <h2>Our Digital Marketing Services</h2>
+                <div class="underline"></div>
+            </div>
+            <!-- These cards will have physics applied -->
+            <div class="services-grid physics-container" id="services-container">
+                <div class="physics-item service-card glass" data-shape="rectangle" data-type="service">
+                    <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3>Search Engine Optimization (SEO)</h3>
+                </div>
+                <div class="physics-item service-card glass" data-shape="rectangle" data-type="service">
+                    <div class="service-icon"><i class="fas fa-share-alt"></i></div>
+                    <h3>Social Media Marketing</h3>
+                </div>
+                <div class="physics-item service-card glass" data-shape="rectangle" data-type="service">
+                    <div class="service-icon"><i class="fas fa-ad"></i></div>
+                    <h3>Google Ads & PPC</h3>
+                </div>
+                <div class="physics-item service-card glass" data-shape="rectangle" data-type="service">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Website Design & Development</h3>
+                </div>
+                <div class="physics-item service-card glass" data-shape="rectangle" data-type="service">
+                    <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+                    <h3>Content Marketing</h3>
+                </div>
+                <div class="physics-item service-card glass" data-shape="rectangle" data-type="service">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Branding & Graphic Design</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Internship Section -->
+        <section id="internship" class="internship">
+            <div class="section-header">
+                <h2>Digital Marketing Internship Program</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="internship-content glass-panel">
+                <p>We provide internship opportunities for students and freshers who want to learn digital marketing
+                    with real projects.</p>
+                <div class="internship-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> SEO Training</li>
+                        <li><i class="fas fa-check-circle"></i> Social Media Marketing</li>
+                        <li><i class="fas fa-check-circle"></i> Content Creation</li>
+                        <li><i class="fas fa-check-circle"></i> Live Client Projects</li>
+                        <li><i class="fas fa-check-circle"></i> Certificate of Completion</li>
+                    </ul>
+                </div>
+                <div class="internship-buttons">
+                    <!-- Link to Google Form (placeholder) -->
+                    <a href="https://forms.google.com" target="_blank" class="btn btn-primary pulse">Apply for
+                        Internship</a>
+                    <a href="#about" class="btn btn-outline">View Details</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Portfolio Section -->
+        <section id="portfolio" class="portfolio">
+            <div class="section-header">
+                <h2>Our Work</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="portfolio-grid physics-container" id="portfolio-container">
+                <div class="physics-item portfolio-card glass" data-shape="rectangle" data-type="portfolio">
+                    <h3>Website Projects</h3>
+                    <p>Modern, fast-loading, SEO-friendly websites for startups.</p>
+                </div>
+                <div class="physics-item portfolio-card glass" data-shape="rectangle" data-type="portfolio">
+                    <h3>Social Media Campaigns</h3>
+                    <p>Viral content and engaged communities.</p>
+                </div>
+                <div class="physics-item portfolio-card glass" data-shape="rectangle" data-type="portfolio">
+                    <h3>SEO Results</h3>
+                    <p>Top 10 Google Rankings for competitive keywords.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="contact">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info glass-panel">
+                    <h3>Get in Touch</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Tech Hub, Startup Avenue, City</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>hello@martkraft.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <a href="https://wa.me/919876543210" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+                <div class="contact-form glass-panel">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+            </div>
+            <p>&copy; 2026 MartKraft Pvt Ltd. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Matter.js Physics Engine -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
